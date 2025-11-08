@@ -4,6 +4,10 @@ A simple MCP server for filesystem operations with directory sandboxing and read
 
 **Early version (0.1) - not thoroughly tested/reviewed, use with caution**
 
+<a href="https://glama.ai/mcp/servers/@Preston-Harrison/fs-mcp-py">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Preston-Harrison/fs-mcp-py/badge" alt="Filesystem Server MCP server" />
+</a>
+
 ## Quick Start
 
 Install dependencies:
